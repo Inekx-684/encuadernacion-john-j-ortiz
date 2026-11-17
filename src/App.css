@@ -1,0 +1,882 @@
+
+/* =========================================
+   ENCUADERNACIÓN JOHN J ORTIZ
+   ESTILOS GENERALES
+========================================= */
+
+:root {
+  font-family: Inter, Arial, sans-serif;
+  color: #17243a;
+  background: #f8fafc;
+  font-synthesis: none;
+
+  /* Colores oficiales */
+  --color-primary: #15365b;
+  --color-primary-hover: #0f2945;
+  --color-primary-light: #eaf1f8;
+  --color-text: #17243a;
+  --color-text-secondary: #617086;
+  --color-border: #dce5ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  min-width: 320px;
+  scroll-behavior: smooth;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  margin: 0;
+  padding: 0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* =========================================
+   CONTENEDOR PRINCIPAL
+========================================= */
+
+.app {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+}
+
+/* =========================================
+   ENCABEZADO Y NAVEGACIÓN
+========================================= */
+
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #ffffff;
+  border-bottom: 1px solid #e8edf3;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.logo-icon {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--color-primary);
+  color: #ffffff;
+  font-weight: 800;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+  font-weight: 500;
+  color: #4b5b70;
+}
+
+.nav a {
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: var(--color-primary);
+}
+
+/* =========================================
+   PRESENTACIÓN PRINCIPAL
+========================================= */
+
+.hero {
+  width: 100%;
+  min-height: 550px;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+  padding: 70px 7%;
+  background: linear-gradient(
+    120deg,
+    #f4f9fc,
+    #eaf1f8
+  );
+}
+
+.eyebrow {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 4.5vw, 65px);
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 22px 0;
+}
+
+.hero h1 span {
+  color: var(--color-primary);
+}
+
+.hero p {
+  font-size: 17px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  max-width: 520px;
+  margin-bottom: 32px;
+}
+
+/* =========================================
+   BOTONES PRINCIPALES
+========================================= */
+
+.primary-button,
+.service-button,
+.product-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-primary);
+  color: #ffffff;
+  border: 1px solid var(--color-primary);
+  border-radius: 10px;
+  padding: 14px 24px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.primary-button:hover,
+.service-button:hover,
+.product-button:hover {
+  background: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.primary-button:focus-visible,
+.service-button:focus-visible,
+.product-button:focus-visible,
+.back-button:focus-visible {
+  outline: 3px solid #80a9d4;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   ILUSTRACIÓN DEL CUADERNO
+========================================= */
+
+.hero-art {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 390px;
+}
+
+.book {
+  position: relative;
+  width: 255px;
+  height: 340px;
+  padding: 55px 35px;
+  border-radius: 9px 20px 20px 9px;
+  background: linear-gradient(
+    145deg,
+    #21476c,
+    #102d4b
+  );
+  box-shadow: 25px 30px 45px #17365336;
+  transform: rotate(-9deg);
+  color: #ffffff;
+}
+
+.book-spiral {
+  position: absolute;
+  left: -12px;
+  top: 20px;
+  bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.book-spiral span {
+  width: 31px;
+  height: 13px;
+  border: 4px solid #becbd4;
+  border-radius: 20px;
+}
+
+.book-title {
+  font-size: 70px;
+  font-weight: 800;
+  margin-bottom: 25px;
+}
+
+.book-line {
+  width: 100%;
+  height: 5px;
+  background: #82b4c0;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+.book-line.short {
+  width: 65%;
+}
+
+.book-footer {
+  position: absolute;
+  bottom: 30px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   SECCIÓN DE SERVICIOS
+========================================= */
+
+.services {
+  width: 100%;
+  padding: 85px 7%;
+  background: #ffffff;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.section-heading h2 {
+  font-size: 36px;
+  margin: 14px 0;
+  color: var(--color-text);
+}
+
+.section-heading p {
+  color: var(--color-text-secondary);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Dos categorías principales */
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 35px;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  background: #ffffff;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.service-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 12px 30px rgba(20, 50, 80, 0.08);
+  transform: translateY(-3px);
+}
+
+.service-icon {
+  font-size: 37px;
+}
+
+.service-card h3 {
+  margin-top: 22px;
+  margin-bottom: 12px;
+  font-size: 23px;
+  color: var(--color-text);
+}
+
+.service-card p {
+  color: #66758a;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+/* Botones de las categorías */
+
+.service-card .service-button {
+  margin-top: auto;
+}
+
+/* =========================================
+   CATÁLOGO DINÁMICO
+========================================= */
+
+.products-section {
+  width: 100%;
+  padding: 85px 7%;
+  background: #f5f8fb;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+/* Tarjetas de productos */
+
+.product-card {
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 18px;
+  overflow: hidden;
+
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(20, 50, 80, 0.1);
+}
+
+.product-image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 190px;
+  font-size: 85px;
+  background: linear-gradient(
+    135deg,
+    #eaf1f8,
+    #e9eef8
+  );
+}
+
+.product-info {
+  padding: 24px;
+}
+
+.product-category {
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.product-info h3 {
+  margin: 12px 0;
+  font-size: 20px;
+  color: var(--color-text);
+}
+
+.product-info p {
+  color: #66758a;
+  font-size: 14px;
+  line-height: 1.7;
+  min-height: 72px;
+}
+
+.product-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.product-bottom strong {
+  font-size: 21px;
+  color: var(--color-primary);
+}
+
+/* =========================================
+   BOTÓN VOLVER A CATEGORÍAS
+========================================= */
+
+.back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  padding: 12px 22px;
+
+  background: transparent;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.back-button:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary-hover);
+}
+
+/* =========================================
+   SECCIÓN DE CONTACTO
+========================================= */
+
+.contact {
+  width: 100%;
+  background: #eaf1f8;
+  padding: 75px 7%;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 32px;
+  color: var(--color-text);
+}
+
+.contact p {
+  color: var(--color-text-secondary);
+  margin-bottom: 30px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   PIE DE PÁGINA
+========================================= */
+
+.footer {
+  width: 100%;
+  background: #112e4a;
+  color: #ffffff;
+  padding: 25px;
+  text-align: center;
+  font-size: 13px;
+}
+
+/* =========================================
+   TABLETAS
+========================================= */
+
+@media (max-width: 1100px) {
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =========================================
+   CELULARES
+========================================= */
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav {
+    gap: 18px;
+    font-size: 14px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 65px 6%;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+  }
+
+  .hero-art {
+    min-height: 340px;
+  }
+
+  .book {
+    transform: rotate(-6deg) scale(0.85);
+  }
+
+  .services {
+    padding: 65px 6%;
+  }
+
+  .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-button {
+    width: 100%;
+  }
+
+  .contact {
+    padding: 65px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 29px;
+  }
+}
+
+/* =========================================
+   CELULARES PEQUEÑOS
+========================================= */
+
+@media (max-width: 600px) {
+  .products-section {
+    padding: 60px 6%;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card {
+    padding: 26px;
+  }
+
+  .product-info p {
+    min-height: auto;
+  }
+
+  .hero p {
+    font-size: 15px;
+  }
+}
+
+
+/* =========================================
+   DIGITALIZACIÓN JOHN J ORTIZ
+========================================= */
+
+.digitalizacion {
+  width: 100%;
+  color: #17243a;
+}
+
+.digital-hero {
+  padding: 65px 7%;
+  background: #15365b;
+  color: white;
+  border-radius: 20px;
+  text-align: center;
+}
+
+.digital-hero .eyebrow {
+  color: #b9d5ee;
+}
+
+.digital-hero h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  margin: 18px 0;
+  color: white;
+}
+
+.digital-hero p {
+  max-width: 700px;
+  margin: 0 auto;
+  color: #e0eaf5;
+  line-height: 1.8;
+}
+
+.digital-experience {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  margin-top: 38px;
+}
+
+.digital-experience div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.digital-experience strong {
+  color: white;
+  font-size: 32px;
+}
+
+.digital-experience span {
+  color: #d7e5f3;
+  font-size: 14px;
+}
+
+.digital-section {
+  padding: 65px 0;
+}
+
+.digital-steps,
+.digital-benefits-grid,
+.digital-conditions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.digital-step,
+.digital-benefits-grid article,
+.digital-conditions-grid article {
+  padding: 27px;
+  background: white;
+  border: 1px solid #dce5ee;
+  border-radius: 16px;
+}
+
+.digital-step-number {
+  display: inline-block;
+  color: #15365b;
+  background: #eaf1f8;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 800;
+}
+
+.digital-step h3,
+.digital-benefits-grid h3,
+.digital-conditions-grid h3 {
+  font-size: 18px;
+  margin: 18px 0 10px;
+}
+
+.digital-step p,
+.digital-benefits-grid p,
+.digital-conditions-grid p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #617086;
+}
+
+.digital-price {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 30px;
+  margin-bottom: 25px;
+  border-radius: 15px;
+  background: #eaf1f8;
+}
+
+.digital-price strong {
+  font-size: 36px;
+  color: #15365b;
+}
+
+.digital-table-container {
+  overflow-x: auto;
+}
+
+.digital-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.digital-table th,
+.digital-table td {
+  padding: 18px;
+  text-align: center;
+  border-bottom: 1px solid #dce5ee;
+}
+
+.digital-table th {
+  background: #15365b;
+  color: white;
+}
+
+.digital-table tr:hover td {
+  background: #f2f6fa;
+}
+
+/* CALCULADORA */
+
+.calculator-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  padding: 35px;
+  background: white;
+  border: 1px solid #dce5ee;
+  border-radius: 18px;
+}
+
+.calculator-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.calculator-fields label {
+  font-weight: 600;
+}
+
+.calculator-fields input[type="number"] {
+  width: 100%;
+  padding: 13px;
+  color: #17243a;
+  background: #ffffff;
+  border: 1px solid #c8d5e2;
+  border-radius: 9px;
+  font-size: 16px;
+}
+
+.calculator-check {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+}
+
+.calculator-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: #15365b;
+}
+
+.calculator-result {
+  padding: 28px;
+  border-radius: 15px;
+  background: #eaf1f8;
+}
+
+.calculator-result h3 {
+  margin-top: 0;
+}
+
+.calculator-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.calculator-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #bccddd;
+}
+
+.calculator-total strong {
+  color: #15365b;
+  font-size: 26px;
+}
+
+.calculator-result p {
+  color: #617086;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .digital-steps,
+  .digital-benefits-grid,
+  .digital-conditions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .calculator-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .digital-hero {
+    padding: 45px 20px;
+  }
+
+  .digital-experience {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .digital-steps,
+  .digital-benefits-grid,
+  .digital-conditions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calculator-card {
+    padding: 20px;
+  }
+
+  .calculator-total {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+
+/* IMÁGENES DE LAS TARJETAS DE SERVICIOS */
+
+.service-image {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.service-card {
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .service-image {
+    height: 220px;
+  }
+}
+

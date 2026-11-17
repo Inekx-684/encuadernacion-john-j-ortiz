@@ -1,0 +1,50 @@
+
+# ==========================================
+# ENCUADERNACIÓN JOHN J ORTIZ
+# Archivos que no deben subirse a GitHub
+# ==========================================
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencias
+node_modules/
+
+# Archivos compilados
+dist/
+dist-ssr/
+
+# Variables de entorno y archivos sensibles
+.env
+.env.*
+!.env.example
+*.local
+
+# Informes de auditoría
+auditoria-seguridad.json
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Configuración de editores
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Archivos de proyectos locales
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
